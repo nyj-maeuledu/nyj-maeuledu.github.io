@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nyj-maeuledu.github.io/sitemap.xml
