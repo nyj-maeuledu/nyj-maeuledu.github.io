@@ -46,6 +46,17 @@ a{color:#2F5D50}a:hover{color:#1F3F36}
 @media (max-width:900px){.og-top{flex-direction:column;gap:10px}.og-top .og-head{order:-1;flex-basis:auto;width:200px;align-self:center}.og-dash{display:none}.og-side{width:100%}.og-mid3{flex-direction:column}.og-wing{flex-basis:auto}.og-burgrid{grid-template-columns:repeat(2,1fr)}.og-regions{grid-template-columns:repeat(2,1fr)}.og-office{flex-direction:column}.og-office>div+div{border-left:0;border-top:1px solid #E2DCCF}}
 .og-plain{display:block;margin-top:8px;font-size:15px;font-weight:700;color:#1F2A24}.og-plain i,.og-mem2 i{font-style:normal;color:#B9C6BF;margin:0 3px}.og-comm2{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:10px}.og-chair2{display:flex;flex-direction:column;font-size:16px;font-weight:700;line-height:1.3;padding-right:14px;border-right:2px solid #E9C58F;color:#1F2A24}.og-chair2 small{font-size:12px;color:#8A5A1F}.og-mem2{font-size:14.5px;font-weight:700;line-height:1.75;color:#1F2A24;text-align:left}
 @media (max-width:640px){.bcard{flex-basis:100%!important;flex-direction:column!important;gap:14px!important;padding:16px!important;min-width:0}.bcard>a:first-child{width:140px!important}.bcard>a:first-child img{width:140px!important}.bcard>div{width:100%;min-width:0}.bcard div[style*="align-items: center; gap: 10px"]{flex-wrap:wrap}.bcard h4{overflow-wrap:anywhere}}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.wcard{background:#FFFDF8;border:1.5px solid #E2DCCF;border-top:6px solid var(--k);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.wthumb img{width:100%;display:block;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.wbody{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.wtag{align-self:flex-start;font-size:12.5px;font-weight:700;color:#fff;background:var(--k);padding:4px 10px;border-radius:999px}
+.wbody h3{margin:4px 0 0;font-family:'Gowun Batang',serif;font-size:21px;line-height:1.35}.wsub{margin:0;font-size:14px;color:#5B665F}
+.wbody ul{list-style:none;margin:6px 0 4px;padding:0;font-size:14.5px;line-height:1.7}.wbody li b{color:var(--k);margin-right:6px}
+.wbtn{display:flex;gap:8px;margin-top:auto;padding-top:8px;flex-wrap:wrap}.wgo{flex:1;text-align:center;text-decoration:none;background:var(--k);color:#fff;font-weight:700;padding:12px;border-radius:999px}
+.wedu{text-decoration:none;color:var(--k);border:1.5px solid var(--k);font-weight:700;padding:11px 14px;border-radius:999px;font-size:14px}
+.wfree{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:20px;text-decoration:none;background:#1F2A24;color:#F6F3EC;border-radius:18px;padding:18px 22px}
+.wfree span{font-size:13px;color:#E9C58F;font-weight:700}.wfree b{font-size:18px}.wfree em{font-style:normal;font-size:14px;color:#C9D2CD}
 </style>
 </head>
 <body>
@@ -229,6 +240,26 @@ a{color:#2F5D50}a:hover{color:#1F3F36}
 <p style="margin: 0; font-size: 13px; color: #5B665F">정원이 차지 않으면 2차 추가 모집을 진행해요.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px"><a target="_blank" rel="noopener" href="https://forms.gle/uU72oFiVYp1PD6K47" style="text-decoration: none; background: #2F5D50; color: #F6F3EC; font-weight: 700; font-size: 17px; padding: 15px 30px; border-radius: 999px">참가 신청하기 →</a><a target="_blank" rel="noopener" href="https://www.instagram.com/reel/DhT0AwpMzMh/" style="text-decoration: none; background: transparent; color: #1F2A24; border: 1.5px solid #1F2A24; font-weight: 700; font-size: 15px; padding: 14px 22px; border-radius: 999px">사전교육 인스타 →</a></div>
 </div>
+</div>
+<div id="winter" style="margin-top: 40px">
+<span style="font-size: 14px; font-weight: 700; color: #8A5A1F; letter-spacing: 0.04em">RAS 연계 겨울방학 창의 활동 · 정약용 마을학교</span>
+<h2 style="font-family: 'Gowun Batang', serif; font-size: 30px; margin: 8px 0 6px">함께 모집 중인 겨울방학 프로그램</h2>
+<p style="margin: 0 0 20px; font-size: 15px; line-height: 1.7; color: #3C4741">모두 참가비 무료예요. 신청 전에 <b>보호자 1인 온라인 사전교육</b>(영상 시청 → 좋아요·팔로우·댓글)을 꼭 해 주세요. 정원이 차면 자동으로 마감돼요.</p>
+<div class="wgrid">
+<div class="wcard" style="--k:#A83C63"><a target="_blank" rel="noopener" href="img/winter/tokyo.jpg" class="wthumb"><img src="img/winter/tokyo-thumb.jpg" alt="여권 없이 떠나는 도쿄행! 포스터" loading="lazy"></a>
+<div class="wbody"><span class="wtag">평내동 마을 첫 번째 이야기</span><h3>여권 없이 떠나는 도쿄행!</h3><p class="wsub">일본 기업 현직자와 함께하는 리얼 여행 일본어</p>
+<ul><li><b>일시</b>2027년 1월 16일(토)</li><li><b>대상</b>1부 초등 10명 오후 1:00~2:00 · 2부 중·고등 10명 오후 2:30~4:00</li><li><b>장소</b>평내동 · <b>참가비</b> 무료</li></ul>
+<div class="wbtn"><a target="_blank" rel="noopener" href="https://forms.gle/sCCztneagovhiELE6" class="wgo">신청하기 →</a><a target="_blank" rel="noopener" href="https://www.instagram.com/reel/DhT0AwpMzMh/" class="wedu">사전교육 영상</a></div></div></div>
+<div class="wcard" style="--k:#C2607A"><a target="_blank" rel="noopener" href="img/winter/ribbon.jpg" class="wthumb"><img src="img/winter/ribbon-thumb.jpg" alt="리본으로 만드는 나만의 헤어핀 포스터" loading="lazy"></a>
+<div class="wbody"><span class="wtag">호평동 마을 두 번째 이야기</span><h3>리본으로 만드는 나만의 헤어핀</h3><p class="wsub">리본 공예 · 예술문화(Arts)</p>
+<ul><li><b>일시</b>2027년 2월 3일(수) 오전 10:00~11:20</li><li><b>대상</b>초등 4~6학년 10명</li><li><b>장소</b>호평동 보드잉카페 · <b>참가비</b> 무료</li></ul>
+<div class="wbtn"><a target="_blank" rel="noopener" href="https://forms.gle/gV4bUPXrNnUPjxzV8" class="wgo">신청하기 →</a><a target="_blank" rel="noopener" href="https://www.instagram.com/reel/DhT0AwpMzMh/" class="wedu">사전교육 영상</a></div></div></div>
+<div class="wcard" style="--k:#5E8F3E"><a target="_blank" rel="noopener" href="img/winter/macrame.jpg" class="wthumb"><img src="img/winter/macrame-thumb.jpg" alt="매듭으로 만드는 나만의 열쇠고리 포스터" loading="lazy"></a>
+<div class="wbody"><span class="wtag">호평동 마을 세 번째 이야기</span><h3>매듭으로 만드는 나만의 열쇠고리</h3><p class="wsub">마크라메 공예 · 예술문화(Arts)</p>
+<ul><li><b>일시</b>2027년 2월 18일(목) 오전 10:00~11:20</li><li><b>대상</b>초등 1~3학년 12명</li><li><b>장소</b>호평동 보드잉카페 · <b>참가비</b> 무료</li></ul>
+<div class="wbtn"><a target="_blank" rel="noopener" href="https://forms.gle/pevUuE6iGPSxBVg4A" class="wgo">신청하기 →</a><a target="_blank" rel="noopener" href="https://www.instagram.com/reel/DhT0AwpMzMh/" class="wedu">사전교육 영상</a></div></div></div>
+</div>
+<a href="boardgame-guide.html" class="wfree"><span>🎲 궁리상점 무료 자료</span><b>우리 아이 나이에 딱! 보드게임 처방전</b><em>연령별 추천 게임 + 집에서 쓰는 변형 규칙 보기 →</em></a>
 </div>
 </section>
 
